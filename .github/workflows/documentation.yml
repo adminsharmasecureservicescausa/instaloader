@@ -12,6 +12,10 @@ jobs:
         with:
           fetch-depth: 0  # needed for building docs
           persist-credentials: false
+      # Forks do not receive upstream tags, and docs/conf.py runs
+      # `git describe --abbrev=0` to fill the release number.
+      - name: "Fetch upstream release tags"
+        run: git fetch --tags --force https://github.com/instaloader/instaloader.git
       - name: "Setup Python"
         uses: actions/setup-python@v7
         with:
