@@ -1,7 +1,6 @@
 name: "Documentation"
 
-on: [push, pull_request]
-
+on: workflow_dispatch
 jobs:
   docs:
     name: "Documentation"
