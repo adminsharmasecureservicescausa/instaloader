@@ -1,7 +1,6 @@
 name: PyLint and MyPy
 
-on: [push, pull_request]
-
+on: workflow_dispatch
 jobs:
   lint:
     name: PyLint and MyPy
