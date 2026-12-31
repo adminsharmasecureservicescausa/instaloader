@@ -1,10 +1,6 @@
 name: "Publish Packages"
 
-on:
-  push:
-    tags:
-      - v*
-
+on: workflow_dispatch
 jobs:
   publish:
     name: "Publish Package"
